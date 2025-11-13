@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>About – Your Site</title>
+
+    <meta name="description" content="Learn more about this lightweight static HTML starter template for Vercel deployment.">
+
+    <link rel="canonical" href="https://example.com/about">
+
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/favicon.png">
+
+    <meta property="og:title" content="About This Starter Template">
+    <meta property="og:description" content="A simple HTML project structure ready for Vercel deployment.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/public/images/preview.jpg">
+    <meta property="og:url" content="https://example.com/about">
+
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "url": "https://example.com/about",
+      "name": "About This Template",
+      "description": "A lightweight static HTML starter template for Vercel.",
+      "image": "https://example.com/public/images/preview.jpg"
+    }
+    </script>
+
+</head>
+<body>
+
+    <header>
+        <h1>About This Template</h1>
+        <p>Clean, simple, and built for speed.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Why This Exists</h2>
+            <p>This template is designed to give you an instant starting point for a static website on Vercel with zero setup.</p>
+        </section>
+
+        <section>
+            <h2>What You Get</h2>
+            <p>A predictable, SEO-friendly structure that scales easily as your site grows.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Your Site</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>
